@@ -1,5 +1,10 @@
 {
   "name": "tvm-watches",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": "." },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "tvmparis.fr", "custom_domain": true },
+    { "pattern": "www.tvmparis.fr", "custom_domain": true }
+  ]
 }
