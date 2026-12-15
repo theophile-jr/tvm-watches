@@ -168,8 +168,8 @@ h3 { font-size: clamp(25px, 4vw, 34px); letter-spacing: -.025em; }
   font-size: 12px;
   font-weight: 600;
 }
-.watch-action span { transition: transform 160ms ease; }
-.watch:active .watch-action span { transform: translate(2px, -2px); }
+.watch-action .arrow-icon { transition: transform 160ms ease; }
+.watch:active .watch-action .arrow-icon { transform: translate(2px, -2px); }
 .watch:focus-visible { outline-offset: 2px; }
 @media (hover: hover) {
   .watch:hover .watch-action { text-decoration: underline; text-underline-offset: 3px; }
