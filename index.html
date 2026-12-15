@@ -14,8 +14,8 @@
   <meta property="og:title" content="TVM Paris">
   <meta property="og:description" content="Achat, vente et recherche personnalisée de montres.">
   <meta property="og:image" content="https://tvmparis.fr/img/og.jpg">
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=02df6fc9be">
+  <script src="site.js?v=53f99a5d46" defer></script>
 </head>
 <body id="accueil">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -35,149 +35,177 @@
     </div>
   </header>
 
-  <main id="contenu">
+  <main id="contenu" tabindex="-1">
     <section class="hero shell" aria-labelledby="titre">
       <div class="hero-copy">
-        <h1 class="eyebrow" id="titre">Marchand horloger indépendant</h1>
-        <p class="hero-positioning">Une sélection de montres de luxe et vintage.</p>
-        <p class="hero-description">Achat, vente et recherche personnalisée.</p>
+        <p class="eyebrow">Marchand horloger indépendant</p>
+        <h1 id="titre">Montres de luxe et vintage, choisies une à une.</h1>
+        <p class="hero-description">Achat, vente et recherche personnalisée, en direct avec Tom.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#boutique">Découvrir les montres <span aria-hidden="true">↓</span></a>
           <a class="button button-secondary" href="#sourcing">Confier ma recherche</a>
         </div>
       </div>
-      <picture class="hero-image">
-        <source media="(min-width: 800px)" srcset="img/bell-ross-br05a-blu-st-sst.webp?v=0047bd4f41">
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1254" height="1254" alt="">
-      </picture>
+      <div class="trust">
+        <ul>
+          <li>
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="10" height="12" rx="3"/><path d="m9 6 1-4h4l1 4M9 18l1 4h4l1-4m-3-9v3l2 1"/></svg>
+            <span>+40 ventes réalisées</span>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5a15 15 0 0 1 0 17 15 15 0 0 1 0-17Z"/></svg>
+            <span>Présent sur Chrono24</span>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <span>Paris</span>
+          </li>
+        </ul>
+      </div>
+      <figure class="hero-image">
+        <img src="img/bell-ross-br05a-blu-st-sst.webp?v=0047bd4f41" width="1254" height="1254" alt="Bell &amp; Ross BR 05 Blue Steel, cadran bleu et bracelet en acier" decoding="async" fetchpriority="high">
+      </figure>
     </section>
 
-    <div class="trust shell">
-      <ul>
-        <li>
-          <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.5-3 7.5-7 10-4-2.5-7-5.5-7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg>
-          <strong>Vendeur Premium</strong>
-          <span>Chrono24</span>
-        </li>
-        <li>
-          <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="10" height="12" rx="3"/><path d="m9 6 1-4h4l1 4M9 18l1 4h4l1-4m-3-9v3l2 1"/></svg>
-          <strong>40+</strong>
-          <span>Ventes réalisées</span>
-        </li>
-        <li>
-          <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-8 8h-1.5L5 22l1.5-5A8 8 0 1 1 20 11.5Z"/><path d="M9 11.5h6"/></svg>
-          <strong>Sur mesure</strong>
-          <span>Clients accompagnés</span>
-        </li>
-      </ul>
-    </div>
-
-    <section class="catalogue shell section-space" id="boutique" aria-labelledby="catalogue-title">
+    <section class="catalogue shell section-space" id="boutique" aria-labelledby="catalogue-title" tabindex="-1">
       <div class="section-heading">
-        <h2 id="catalogue-title">Montres disponibles</h2>
+        <div class="catalogue-heading">
+          <h2 id="catalogue-title">Montres disponibles</h2>
+          <button type="button" class="text-action" data-share="catalogue" hidden><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg><span class="share-label">Partager</span></button>
+        </div>
+        <div class="share-result" data-share-result="catalogue">
+          <p class="share-status" role="status"></p>
+          <input class="share-link-input" type="url" aria-label="Lien du catalogue à copier" readonly hidden>
+        </div>
       </div>
       <div class="shop" id="watch-catalogue">
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Omega%20Seamaster%20Aqua%20Terra." target="_blank" rel="noopener noreferrer">
     <img src="img/omega-aquaterra-251830.webp?v=37894321c0" alt="Omega Seamaster Aqua Terra" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Omega Seamaster Aqua Terra</strong>
     <small>36 mm • Acier • Quartz</small>
-    <small>Réf. : 2518.30</small>
+    <small class="watch-reference">Réf. : 2518.30</small>
     <small>État : 8/10</small>
-    <b>1 850 €</b>
+    <b class="watch-price">1 850 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Bell%20%26%20Ross%20BR%2005%20Blue%20Steel." target="_blank" rel="noopener noreferrer">
     <img src="img/bell-ross-br05a-blu-st-sst.webp?v=0047bd4f41" alt="Bell &amp; Ross BR 05 Blue Steel" loading="lazy" decoding="async" width="1254" height="1254">
+    <span class="availability">Disponible</span>
     <strong>Bell &amp; Ross BR 05 Blue Steel</strong>
     <small>40 mm • Acier • Automatique</small>
-    <small>Réf. : BR05A-BLU-ST/SST</small>
+    <small class="watch-reference">Réf. : BR05A-BLU-ST/SST</small>
     <small>État : 8,5/10</small>
-    <b>2 490 €</b>
+    <b class="watch-price">2 490 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Omega%20Seamaster%20120M." target="_blank" rel="noopener noreferrer">
     <img src="img/omega-seamaster-120m.webp" alt="Omega Seamaster 120M" loading="lazy" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Omega Seamaster 120M</strong>
     <small>36 mm • Acier • Quartz</small>
-    <small>Réf. : 196.1501</small>
+    <small class="watch-reference">Réf. : 196.1501</small>
     <small>État : 9/10</small>
-    <b>1 240 €</b>
+    <b class="watch-price">1 240 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Chanel%20J12%20Phantom." target="_blank" rel="noopener noreferrer">
-    <img src="img/chanel-j12-h6185.webp" alt="Chanel J12 Phantom" decoding="async" width="1254" height="1254">
+    <img src="img/chanel-j12-h6185.webp" alt="Chanel J12 Phantom" loading="lazy" decoding="async" width="1254" height="1254">
+    <span class="availability">Disponible</span>
     <strong>Chanel J12 Phantom</strong>
     <small>38 mm • Céramique noire • Automatique</small>
-    <small>Réf. : H6185</small>
+    <small class="watch-reference">Réf. : H6185</small>
     <small>État : 9,5/10</small>
     <small>Boîte et carte de garantie</small>
-    <b>4 400 €</b>
+    <b class="watch-price">4 400 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Omega%20Constellation%20Lady." target="_blank" rel="noopener noreferrer">
     <img src="img/omega-constellation-lady.webp" alt="Omega Constellation Lady" loading="lazy" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Omega Constellation Lady</strong>
     <small>23 mm • Acier • Quartz</small>
-    <small>Réf. : 1561.51</small>
+    <small class="watch-reference">Réf. : 1561.51</small>
     <small>État : 9/10</small>
-    <b>990 €</b>
+    <b class="watch-price">990 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Omega%20Gen%C3%A8ve%20Century%20Ultra%20Thin." target="_blank" rel="noopener noreferrer">
     <img src="img/omega-geneve-century-ultra-thin.webp" alt="Omega Genève Century Ultra Thin" loading="lazy" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Omega Genève Century Ultra Thin</strong>
     <small>20 mm • Plaqué or • Remontage manuel</small>
-    <small>Réf. : 511.213</small>
+    <small class="watch-reference">Réf. : 511.213</small>
     <small>État : 8,5/10</small>
-    <b>550 €</b>
+    <b class="watch-price">550 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Waltham%20Incabloc%2017%20Jewels." target="_blank" rel="noopener noreferrer">
     <img src="img/waltham-incabloc.webp" alt="Waltham Incabloc 17 Jewels" loading="lazy" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Waltham Incabloc 17 Jewels</strong>
     <small>19,5 mm • Plaqué or • Remontage manuel</small>
     <small>État : 8,5/10</small>
-    <b>290 €</b>
+    <b class="watch-price">290 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
   <a class="watch" href="https://wa.me/33761051086?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20la%20Alpina%20Startimer%20Pilot%2044%20mm." target="_blank" rel="noopener noreferrer">
     <img src="img/alpina-startimer-pilot-44mm.webp" alt="Alpina Startimer Pilot" loading="lazy" decoding="async" width="2048" height="2048">
+    <span class="availability">Disponible</span>
     <strong>Alpina Startimer Pilot</strong>
     <small>44 mm • Acier et or rose • Automatique</small>
-    <small>Réf. : AL-525GG4S24</small>
+    <small class="watch-reference">Réf. : AL-525GG4S24</small>
     <small>État : 10/10 — Neuve</small>
     <small>Full Set</small>
-    <b>650 €</b>
+    <b class="watch-price">650 €</b>
     <span class="watch-action">Je suis intéressé <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
   </a>
       </div>
-      <nav class="shop-pagination" aria-label="Pages du catalogue" hidden></nav>
+      <button type="button" class="button button-secondary catalogue-expand" id="catalogue-expand" aria-controls="watch-catalogue" hidden>Voir toutes les montres</button>
     </section>
 
     <section class="sourcing-section section-space" id="sourcing" aria-labelledby="sourcing-title" tabindex="-1">
       <div class="shell sourcing-layout">
         <div>
           <h2 id="sourcing-title">Recherche personnalisée</h2>
-          <p class="section-description">Vous recherchez une montre particulière ? TVM Paris vous accompagne dans la recherche et l’acquisition d’une pièce correspondant à vos attentes.</p>
+          <p class="section-description">Dites-moi quelle montre vous cherchez. Je compare les pièces et les vendeurs, puis je vous accompagne jusqu’à l’acquisition.</p>
           <ol class="sourcing-steps">
-            <li><strong>Définition du projet</strong><p>Modèle, budget, critères et échéance.</p></li>
-            <li><strong>Recherche et sélection</strong><p>Je repère les pièces qui correspondent à vos attentes auprès de vendeurs tiers.</p></li>
-            <li><strong>Vérification et validation</strong><p>Je vous présente la montre, ses caractéristiques et les conditions d’acquisition.</p></li>
-            <li><strong>Acquisition et accompagnement</strong><p>Je vous accompagne dans la transaction et le contrôle final de la montre selon les modalités convenues.</p></li>
+            <li><strong>Définition du projet</strong><p>Je précise avec vous le modèle, le budget et les critères qui comptent, pour cibler d’emblée les bonnes pièces.</p></li>
+            <li><strong>Recherche et sélection</strong><p>Je compare les offres de différents vendeurs, j’écarte celles qui cadrent mal avec votre projet et j’évalue le prix par rapport au marché.</p></li>
+            <li><strong>Vérification et validation</strong><p>Je rassemble les éléments disponibles sur l’état, l’origine et l’authenticité de la montre. Je vous explique ce qui a pu être vérifié avant votre décision.</p></li>
+            <li><strong>Acquisition et accompagnement</strong><p>Je négocie avec le vendeur lorsque c’est possible et je vous accompagne dans les étapes de la transaction et les vérifications convenues.</p></li>
           </ol>
-          <a class="button button-secondary" href="#demande">Confier ma recherche à TVM Paris <span aria-hidden="true">↓</span></a>
         </div>
         <div class="form-panel" id="demande">
           <h3>Parlez-moi de votre recherche</h3>
+          <p class="form-intro">Sans engagement</p>
           <form id="sourcing-form">
-            <label for="nom">Votre nom</label>
+            <label for="nom">Votre nom <span>(obligatoire)</span></label>
             <input id="nom" name="nom" required autocomplete="name">
-            <label for="montre">Montre recherchée</label>
+            <label for="montre">Montre recherchée <span>(obligatoire)</span></label>
             <input id="montre" name="montre" required placeholder="Marque, modèle, référence">
-            <label for="budget">Budget <span>(facultatif)</span></label>
-            <input id="budget" name="budget" inputmode="decimal" placeholder="8 000 €">
+            <label for="budget">Budget en euros <span>(facultatif)</span></label>
+            <input id="budget" name="budget" inputmode="decimal" placeholder="8 000">
             <label for="details">Précisions <span>(facultatif)</span></label>
-            <textarea id="details" name="details" rows="3" placeholder="Année, état, boîte et papiers"></textarea>
+            <textarea id="details" name="details" rows="3" placeholder="Année, cadran, points importants…"></textarea>
+            <details class="form-options">
+              <summary>Préciser mes critères <span>(facultatif)</span></summary>
+              <label for="etat">État souhaité</label>
+              <select id="etat" name="etat">
+                <option value="">Sans préférence</option>
+                <option>Neuf</option>
+                <option>Très bon état</option>
+                <option>Patine acceptée</option>
+              </select>
+              <label for="accessoires">Boîte et papiers</label>
+              <select id="accessoires" name="accessoires">
+                <option value="">Sans préférence</option>
+                <option>Boîte et papiers indispensables</option>
+                <option>Boîte et papiers souhaités</option>
+              </select>
+              <label for="echeance">Échéance souhaitée</label>
+              <input id="echeance" name="echeance" type="date">
+            </details>
             <button type="submit" class="button button-primary" disabled>Envoyer ma demande sur WhatsApp <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></button>
           </form>
           <noscript><p>Vous pouvez aussi <a href="https://wa.me/33761051086">envoyer votre recherche par WhatsApp</a>.</p></noscript>
@@ -185,32 +213,35 @@
       </div>
     </section>
 
-    <section class="contact-section shell section-space" id="contact" aria-labelledby="contact-title">
+    <section class="contact-section shell section-space" id="contact" aria-labelledby="contact-title" tabindex="-1">
       <div>
         <h2 id="contact-title">Contact</h2>
         <p class="section-description">Une question sur une montre ou sur votre recherche ? Échangez directement avec Tom.</p>
       </div>
       <div class="contact-actions">
-        <a class="button button-primary" href="https://wa.me/33761051086" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
-        <a class="text-action" href="https://www.instagram.com/tvm.watches/" target="_blank" rel="noopener noreferrer">Instagram <span class="muted">@tvm.watches</span> <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        <a class="button button-primary" href="https://wa.me/33761051086?text=Bonjour%20Tom%2C%20j%E2%80%99ai%20une%20question%20au%20sujet%20de%20TVM%20Paris." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        <a class="text-action" href="https://www.instagram.com/tvm.watches/" target="_blank" rel="noopener noreferrer">Instagram <svg class="arrow-icon" aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
+        <a class="phone-link" href="tel:+33761051086" aria-label="Appeler le +33 7 61 05 10 86">+33 7 61 05 10 86</a>
       </div>
       <div class="utility-actions">
-        <button type="button" class="text-action" id="share" hidden><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg>Partager le site</button>
+        <button type="button" class="text-action" data-share="site" hidden><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M5 11v9h14v-9"/></svg><span class="share-label">Partager le site</span></button>
         <a class="text-action" href="tvm.vcf" download><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>Enregistrer le contact</a>
       </div>
-      <div id="status" role="status"></div>
+      <div class="share-result" data-share-result="site">
+        <p class="share-status" role="status"></p>
+        <input class="share-link-input" type="url" aria-label="Lien du site à copier" readonly hidden>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
       <p>TVM Paris · Marchand horloger indépendant</p>
-      <details class="legal"><summary>Mentions légales</summary><p><strong>Éditeur.</strong> Tom Mariette, entrepreneur individuel (EI), nom commercial TVM. 46 rue de la Cloche, 77300 Fontainebleau, France. SIREN 915 000 301. Responsable de la publication : Tom Mariette. Contact : <a href="https://wa.me/33761051086">+33 7 61 05 10 86</a> (WhatsApp) ou <a href="https://www.instagram.com/tvm.watches/">@tvm.watches</a> sur Instagram.</p><p><strong>Hébergeur.</strong> Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. cloudflare.com</p><p><strong>Données personnelles.</strong> Ce site n'utilise ni cookies ni mesure d'audience. Le formulaire n'enregistre rien : il ouvre WhatsApp avec votre message, que vous êtes libre d'envoyer ou non. Les informations transmises servent uniquement à répondre à votre demande. Vous pouvez demander leur accès, leur rectification ou leur suppression en écrivant à Tom, et saisir la CNIL (cnil.fr) en cas de difficulté.</p><p><strong>Montres et prix.</strong> Prix en euros, sous réserve de disponibilité. Aucune vente n'est conclue sur ce site : elle se fait directement avec Tom.</p><p><strong>Marques.</strong> TVM est un revendeur indépendant, sans lien avec les marques citées, qui appartiennent à leurs propriétaires. Photos et contenus © TVM.</p></details>
+      <details class="legal"><summary>Mentions légales</summary><p><strong>Éditeur.</strong> Tom Mariette, entrepreneur individuel (EI), nom commercial TVM. 46 rue de la Cloche, 77300 Fontainebleau, France. SIREN 915 000 301. Responsable de la publication : Tom Mariette. Contact : <a href="https://wa.me/33761051086">+33 7 61 05 10 86</a> (WhatsApp) ou <a href="https://www.instagram.com/tvm.watches/">@tvm.watches</a> sur Instagram.</p><p><strong>Hébergeur.</strong> Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. cloudflare.com</p><p><strong>Mesure d’audience.</strong> Lorsque Cloudflare Web Analytics est activé pour une visite, son script mesure les consultations et les performances de chargement à partir des informations du navigateur. Ce script de mesure n’utilise ni cookies ni stockage local. Selon Cloudflare, l’adresse IP reçue avec la requête est écartée au centre de données et n’est pas conservée dans ses bases ou journaux de mesure. Voir la <a href="https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/">documentation de Cloudflare Web Analytics</a>.</p><p><strong>Données personnelles.</strong> Le formulaire n’enregistre pas votre saisie sur le site. Il ouvre WhatsApp avec votre message, que vous êtes libre d’envoyer. Les informations transmises servent uniquement à répondre à votre demande. Vous pouvez demander leur accès, leur rectification ou leur suppression en écrivant à Tom, et saisir la CNIL (cnil.fr) en cas de difficulté.</p><p><strong>Montres et prix.</strong> Prix en euros, sous réserve de disponibilité. Aucune vente n'est conclue sur ce site : elle se fait directement avec Tom.</p><p><strong>Marques.</strong> TVM est un revendeur indépendant, sans lien avec les marques citées, qui appartiennent à leurs propriétaires. Photos et contenus © TVM.</p></details>
     </div>
   </footer>
 
   <nav class="mobile-nav" aria-label="Navigation principale">
-      <a href="#accueil" aria-current="location"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10H3z M9 20v-6h6v6"/></svg><span>Accueil</span></a>
       <a href="#boutique"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="4"/><path d="m9 6 1-4h4l1 4M9 18l1 4h4l1-4m-3-13v3l2 1"/></svg><span>Montres</span></a>
       <a href="#sourcing"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span>Recherche</span></a>
       <a href="#contact"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.7 8.7 0 0 1-9 8.5 9.8 9.8 0 0 1-3.8-.8L3 21l1.5-4.1A8.1 8.1 0 0 1 3 12a9 9 0 0 1 18-.5Z"/><path d="M8 11.5h8"/></svg><span>Contact</span></a>
