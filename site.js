@@ -89,6 +89,60 @@ function setupNavigation() {
   highlightSection();
 }
 
+function setupSourcingScroll() {
+  const link = document.querySelector('.hero-actions a[href="#sourcing"]');
+  const target = document.querySelector(link.hash);
+  const desktop = matchMedia('(min-width: 800px)');
+  const root = document.documentElement;
+  let stopScroll;
+
+  link.addEventListener('click', event => {
+    if (desktop.matches || reducedMotion.matches || event.defaultPrevented ||
+        event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+    event.preventDefault();
+    stopScroll?.();
+    const from = window.scrollY;
+    const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+    const to = Math.max(0, Math.min(from + target.getBoundingClientRect().top - margin, root.scrollHeight - root.clientHeight));
+    const distance = to - from;
+    const duration = Math.min(900, Math.max(360, 400 + Math.abs(distance) * .27));
+    const controller = new AbortController();
+    const options = { passive: true, signal: controller.signal };
+    let frame;
+
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    root.classList.add('is-scrolling-to-sourcing');
+
+    function stop() {
+      cancelAnimationFrame(frame);
+      controller.abort();
+      root.classList.remove('is-scrolling-to-sourcing');
+      stopScroll = undefined;
+    }
+
+    stopScroll = stop;
+    for (const type of ['wheel', 'touchstart', 'pointerdown', 'keydown', 'popstate']) {
+      window.addEventListener(type, stop, options);
+    }
+
+    const start = performance.now();
+    function scroll(now) {
+      const elapsed = Math.min(1, (now - start) / duration);
+      const progress = elapsed < .5 ? 4 * elapsed ** 3 : 1 - (-2 * elapsed + 2) ** 3 / 2;
+      window.scrollTo({ top: from + distance * progress, behavior: 'auto' });
+      if (elapsed < 1) {
+        frame = requestAnimationFrame(scroll);
+      } else {
+        stop();
+        target.focus({ preventScroll: true });
+      }
+    }
+
+    frame = requestAnimationFrame(scroll);
+  });
+}
+
 function setupContact() {
   const form = document.querySelector('#sourcing-form');
   const share = document.querySelector('#share');
@@ -134,4 +188,5 @@ function setupContact() {
 
 setupCatalogue();
 setupNavigation();
+setupSourcingScroll();
 setupContact();
